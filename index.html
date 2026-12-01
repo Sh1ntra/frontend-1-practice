@@ -2,8 +2,167 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>123</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Выбор даты и времени - Барбершоп</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="page">
+
+  <header class="header">
+    <div class="header__inner">
+      <a class="header__logo" href="#">LOGO</a>
+      <nav class="nav">
+        <a class="nav__link" href="#">Услуги</a>
+        <a class="nav__link" href="#">Онлайн-запись</a>
+        <a class="nav__link" href="#">Команда</a>
+        <a class="nav__link" href="#">Отзывы</a>
+        <a class="nav__link" href="#">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="steps">
+    <ol class="steps__list">
+      <li class="steps__item steps__item--done">
+        <a class="steps__link" href="#"><span class="steps__circle">✓</span><span class="steps__label">Мастер</span></a>
+      </li>
+      <li class="steps__line stweps__line--done" aria-hidden="true"></li>
+      <li class="steps__item steps__item--done">
+        <a class="steps__link" href="#"><span class="steps__circle">✓</span><span class="steps__label">Услуги</span></a>
+      </li>
+      <li class="steps__line steps__line--done" aria-hidden="true"></li>
+      <li class="steps__item steps__item--active">
+        <span class="steps__circle">3</span><span class="steps__label">Дата и время</span>
+      </li>
+      <li class="steps__line" aria-hidden="true"></li>
+      <li class="steps__item">
+        <span class="steps__circle">4</span><span class="steps__label">Контакты</span>
+      </li>
+      <li class="steps__line" aria-hidden="true"></li>
+      <li class="steps__item">
+        <span class="steps__circle">5</span><span class="steps__label">Подтверждение</span>
+      </li>
+    </ol>
+  </div>
+
+  <main class="main">
+    <div class="page-title">
+      <a class="back-link" href="#">Назад</a>
+      <h1 class="page-title__heading">Выберите дату и время</h1>
+      <p class="page-title__subtitle">Можно выбрать один день и одно свободное время</p>
+    </div>
+
+    <form class="booking" action="#">
+      <section class="calendar" aria-labelledby="calendar-title">
+        <div class="calendar__header">
+          <h2 class="calendar__month" id="calendar-title">Декабрь 2026</h2>
+          <div class="calendar__controls">
+            <button class="calendar__arrow" type="button" aria-label="Предыдущий месяц">‹</button>
+            <button class="calendar__arrow" type="button" aria-label="Следующий месяц">›</button>
+          </div>
+        </div>
+
+        <ul class="calendar__weekdays">
+          <li class="calendar__weekday">Пн</li>
+          <li class="calendar__weekday">Вт</li>
+          <li class="calendar__weekday">Ср</li>
+          <li class="calendar__weekday">Чт</li>
+          <li class="calendar__weekday">Пт</li>
+          <li class="calendar__weekday">Сб</li>
+          <li class="calendar__weekday">Вс</li>
+        </ul>
+
+        <div class="calendar__days">
+          <span class="day day--disabled">30</span>
+          <span class="day day--disabled">1</span>
+          <label class="day"><input class="day__input" type="radio" name="date" value="2"><span class="day__number">2</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="3"><span class="day__number">3</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="4" checked><span class="day__number">4</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="5"><span class="day__number">5</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="6"><span class="day__number">6</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="7"><span class="day__number">7</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="8"><span class="day__number">8</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="9"><span class="day__number">9</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="10"><span class="day__number">10</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="11"><span class="day__number">11</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="12"><span class="day__number">12</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="13"><span class="day__number">13</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="14"><span class="day__number">14</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="15"><span class="day__number">15</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="16"><span class="day__number">16</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="17"><span class="day__number">17</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="18"><span class="day__number">18</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="19"><span class="day__number">19</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="20"><span class="day__number">20</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="21"><span class="day__number">21</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="22"><span class="day__number">22</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="23"><span class="day__number">23</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="24"><span class="day__number">24</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="25"><span class="day__number">25</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="26"><span class="day__number">26</span></label>
+          <label class="day"><input class="day__input" type="radio" name="date" value="27"><span class="day__number">27</span></label>
+        </div>
+      </section>
+
+      <section class="slots" aria-labelledby="slots-title">
+        <h2 class="slots__title" id="slots-title">Время на 4 декабря</h2>
+        <div class="slots__grid">
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="10:00"><span class="slot__time">10:00</span></label>
+          <span class="slot slot--busy"><span class="slot__time">11:00</span><span class="slot__note">Занято</span></span>
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="12:00"><span class="slot__time">12:00</span></label>
+          <span class="slot slot--busy"><span class="slot__time">13:00</span><span class="slot__note">Занято</span></span>
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="14:00" checked><span class="slot__time">14:00</span></label>
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="15:00"><span class="slot__time">15:00</span></label>
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="16:00"><span class="slot__time">16:00</span></label>
+          <label class="slot"><input class="slot__input" type="radio" name="time" value="17:00"><span class="slot__time">17:00</span></label>
+        </div>
+      </section>
+
+      <div class="summary">
+        <div class="summary__info">
+          <p class="summary__caption">Ваша запись</p>
+          <p class="summary__value">Пятница, 4 декабря, 14:00 · 90 мин</p>
+        </div>
+        <button class="button" type="submit">Далее</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__columns">
+        <div class="footer__column">
+          <a class="footer__logo" href="#">LOGO</a>
+          <p class="footer__text">Дружелюбное описание услуг</p>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Контакты</h3>
+          <ul class="footer__list">
+            <li class="footer__item">
+              <img class="footer__icon" src="images/map-pin.svg" alt="">
+              ул. Садовая, 15, Москва
+            </li>
+            <li class="footer__item">
+              <img class="footer__icon" src="images/phone.svg" alt="">
+              <a class="footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__title">Режим работы</h3>
+          <p class="footer__text">Пн–Пт: 9:00 – 21:00</p>
+          <p class="footer__text">Сб–Вс: 10:00 – 19:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026. Все права защищены.</p>
+        <a class="footer__link footer__link--small" href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
